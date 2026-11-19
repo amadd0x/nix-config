@@ -1,7 +1,7 @@
 # Desktop machines I sit at (atlas, hermes): shell, audio, printing, and the
 # apps I want everywhere. The desktop environment itself stays per host.
 {pkgs, ...}: {
-  imports = [./zsh.nix];
+  imports = [./zsh.nix ./discord.nix];
 
   users.defaultUserShell = pkgs.zsh;
 
@@ -56,10 +56,7 @@
     google-chrome
     slack
     teams-for-linux
-    # From unstable: its Discord runs in an FHS env (useFHSEnv), leaving the
-    # binary unpatched so Krisp's signature check passes. The 26.05 package
-    # patches the binary and Krisp refuses to load ("not signed by Discord").
-    pkgs.unstable.discord
+    # discord: see ./discord.nix
     steam
     prismlauncher
     lmstudio
