@@ -56,7 +56,10 @@
     google-chrome
     slack
     teams-for-linux
-    discord
+    # From unstable: its Discord runs in an FHS env (useFHSEnv), leaving the
+    # binary unpatched so Krisp's signature check passes. The 26.05 package
+    # patches the binary and Krisp refuses to load ("not signed by Discord").
+    pkgs.unstable.discord
     steam
     prismlauncher
     lmstudio
