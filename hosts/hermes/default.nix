@@ -46,5 +46,9 @@ in {
   environment.systemPackages = with pkgs; [
     pkgs.unstable.code-cursor
     horizonLauncherWithMsa
+
+    # Photo culling/editing; ingest-card uses exiftool to sort by capture date.
+    darktable
+    exiftool
   ];
 }
