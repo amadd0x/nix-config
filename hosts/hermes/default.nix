@@ -27,6 +27,7 @@ in {
     ../common/optional/dev.nix
     ../common/optional/workstation.nix
     ../common/optional/tailscale.nix
+    ./photos-share.nix
   ];
 
   # amaddox's home-manager config, deployed with the system (`make switch HOST=hermes`).
