@@ -38,7 +38,9 @@
     # Desktop utilities
     xclip
     glib-networking
-    flameshot
+    # Unstable: 13.3.0 offsets the capture overlay when monitors are staggered vertically
+    # (flameshot-org/flameshot#4372); fixed in 14+.
+    pkgs.unstable.flameshot
     peek
     termdown
     remmina
